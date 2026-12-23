@@ -151,7 +151,7 @@ function App() {
             display: 'flex',
             flexDirection: 'column',
             gap: '8px',
-            border: '1px solid #444',
+            border: '1px solid #347c3a',
             padding: '16px',
             borderRadius: '8px',
             marginBottom: '24px',
@@ -161,8 +161,8 @@ function App() {
 
           <select value={tipo} onChange={(e) => setTipo(e.target.value)}>
             <option value="BICI">BICI</option>
-            <option value="CORRER">CORRER</option>
-            <option value="GIMNASIO">GIMNASIO</option>
+            <option value="CAMINATA">CAMINATA</option>
+         
           </select>
 
           <input
